@@ -1,0 +1,305 @@
+header {
+display:block;
+margin-bottom: 1px;
+}
+
+nav {
+display:block;
+width: 20%;
+float: left;
+}
+
+section {
+display:block;
+width: 70%;
+float: right;
+}
+
+body {
+color: #FFEE44;
+font-size: 16px;
+background-color: #2277dd;
+font-family: stoke, Lucida Bright, liberation;
+}
+
+a:link { color:#FFEE55; text-decoration:none; }
+a:visited { color:#FFEE33; text-decoration:none; }
+ol { line-height: 200%; }
+ul { line-height: 200%; }
+
+
+nav ul {
+color: #FFEE44;
+margin-top: 40px;
+line-height: 230%;
+list-style-type: square;
+}
+
+.ender {
+float: right;
+text-align: right;
+font-size: 14px;
+line-height: 140%;
+font-family: karla, verdana, ubuntu;
+}
+
+img.imgLogo {
+padding-bottom: 10px;
+border-bottom: 3px solid #FFFFFF;
+margin-bottom: 6px;
+}
+
+div.apres {
+text-align: center;
+font-size: 16px;
+} 
+
+p{
+    font-family: stoke, Lucida Bright, liberation;
+}
+
+.Titulo {
+  text-align: center;
+}
+
+.listaMat {
+  color: #202020;
+  width: 340px;
+  border: 3px solid #202020;
+  margin: 0px auto 10px auto;
+  padding: 10px 10px 10px 30px;
+  background-color: #EEEEBB;
+  font-size: 14px;
+  font-family: 'karla';
+}
+
+
+.listaMat ol {
+  color: #202020;
+  list-style-type: lower-alpha;
+}
+
+.preco {
+  color: #cc0000;
+}
+
+.listaMat ul {
+  margin: 0px auto 10px auto;
+  padding: 10px 10px 10px 30px;
+  list-style-type: square;
+}
+
+
+.tabAcab {
+color: #000000;
+margin-top: 6px;
+border-collapse: collapse;
+background-color: #FFFFCC;
+font-size: 15px;
+font-family: karla, verdana, ubuntu;
+}
+.tabAcab th {
+border: 2px solid #000000;
+padding: 6px 12px 6px 12px;
+}
+
+.tabAcab td {
+border: 2px solid #000000;
+padding: 6px 12px 6px 12px;
+}
+.tabAcab .linTH {
+color: #EEEE00;
+text-align: center;
+vertical-align: middle;
+background-color: #666666;
+}
+.tabAcab.colTH {
+color: #000000;
+text-align: left;
+background-color: #AAAAAA;
+}
+.tabAcab .preco {
+color: #CC0000;
+}
+.tabAcab .imgAcab {
+width: 60px;
+height: 44px;
+}
+
+
+.divCompras {
+  color: #000000;
+  border: 2px solid #000000;
+  margin: 20px auto;
+  padding: 6px 6px 15px 6px;
+  background-color: #FFFFCC;
+  font-size: 12px;
+  width: 550px;
+}
+
+.listaCompras {
+  float: right;
+  width: 210px;
+  height: 180px;
+  margin-top: 2px;
+  margin-left: 10px;
+}
+
+.colLabSelProd {
+  width: 230px;
+  height: 40px;
+  float: left;
+}
+
+.colSelProd {
+  width: 160px;
+  float: right;
+}
+
+.linhaProdSel {
+  float: left;
+  width: 220px;
+  margin-bottom: 6px;
+}
+
+.elemEsq {
+  float: left;
+  display: block;
+}
+
+.elemDir {
+  float: right;
+  display: block;
+}
+
+.botoes {
+  text-align: right;
+  margin: 20px 10px 0px 10px;
+}
+
+.fsEsq {
+  float: left;
+  display: inline;
+  margin: 0;
+}
+
+.fsDir {
+  float: right;
+  display: inline;
+  margin: 0;
+}
+
+.inpGrande {
+  width: 380px;
+}
+
+.inpMedio {
+  width: 80px;
+}
+
+.inpNCC {
+  width: 130px;
+}
+
+.inpTelef {
+  width: 90px;
+}
+
+.inpEnder {
+  width: 180px;
+  height: 50px;
+}
+
+.numDD {
+  width: 30px;
+}
+
+.numQD {
+  width: 50px;
+}
+
+.divLinha {
+  width: 500px;
+  margin-bottom: 6px;
+}
+
+.colLabCrd {
+  width: 260px;
+  height: 40px;
+  float: left;
+}
+
+.colPri {
+  float: left;
+  width: 90px;
+  display: block;
+}
+
+.colPriCompras {
+  float: left;
+  width: 86px;
+  display: block;
+}
+
+.colPriPag {
+  float: left;
+  width: 250px;
+  display: block;
+}
+
+.janMaterial {
+  font-family: karla, verdana, ubuntu;
+  color: #EEEE00;
+  text-align: center;
+  font-size: 16px;
+  margin: 20px auto;
+  padding: 15px;
+  width: 250px;
+}
+
+p {
+  text-align: center;
+  font-family: karla, verdana, ubuntu;
+   font-size: 16px;
+}
+.listaMat a {
+  text-decoration: none;   
+  color: #303030;          
+}
+
+.listaMat a:visited {
+  color: #303030;
+}
+
+.listaMat a:hover {
+  color: #000;           
+}
+
+.menuTab {
+  height: 40px;
+}
+
+.tabAcab a {
+  text-decoration: none;   
+  color: #303030;          
+}
+
+.tabAcab a:visited {
+  color: #303030;          
+}
+
+#ImgDes {
+  width: 150px;
+  height: auto;
+  margin: 10px auto;  
+  display: block;
+}
+
+.tabAcab .colTH {
+  color: #000000;              
+  text-align: left;
+  background-color: #AAAAAA;  
+}
+
+
+
